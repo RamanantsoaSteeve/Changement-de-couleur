@@ -1,0 +1,21 @@
+body {
+    cursor: pointer;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: rgb(var(---x),var(---y),var(---z));
+    transition: 2s;
+}
+.couleur {
+    position: absolute;
+    background-color: black;
+    border-radius: 3px;
+    top: 45%;
+    left: 45%;
+    height: 40px;
+    width: 150px;
+}
+p {
+    color: antiquewhite;
+    text-align: center;
+}
